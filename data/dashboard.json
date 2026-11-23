@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-11-22T01:15:11+00:00",
+  "generated_at": "2026-11-23T01:39:42+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 153,
+    "days_to_go": 152,
     "weeks_to_go": 21,
     "swim_km": 1.9,
     "bike_km": 90,
     "run_km": 21.1
   },
   "plan": {
-    "current_week": 16,
+    "current_week": 17,
     "phase": "3 – Build I",
-    "recovery_week": true,
+    "recovery_week": false,
     "weeks_total": 38,
     "sport_targets": {
       "swim": 2,
-      "bike": 2,
+      "bike": 3,
       "gym": 2
     },
     "bike_hours_target": 5.0,
     "ftp_waypoint_w": 262,
-    "weight_target_kg": 85.9,
+    "weight_target_kg": 85.7,
     "deficit_active": true
   },
   "targets": {
@@ -67,9 +67,9 @@
   "current": {
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
-    "rhr_bpm": 58,
-    "sleep_h_7d": 6.8,
-    "readiness": 79,
+    "rhr_bpm": 57,
+    "sleep_h_7d": 6.9,
+    "readiness": 81,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
@@ -82,13 +82,8 @@
     },
     {
       "level": "amber",
-      "metric": "RPE",
-      "text": "1 Einheiten ohne Bewertung. sRPE-Last ist unvollstaendig — auf der Uhr bewerten oder in manual.json nachtragen."
-    },
-    {
-      "level": "amber",
       "metric": "Schlaf",
-      "text": "Schnitt 6.8 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
+      "text": "Schnitt 6.9 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
     }
   ],
   "weekly": [
@@ -97,15 +92,15 @@
       "phase": "1 – Grundlage",
       "recovery_week": true,
       "swims": 0,
-      "bikes": 1,
+      "bikes": 0,
       "gyms": 0,
       "runs": 2,
       "run_km": 10.4,
-      "total_hours": 2.1,
-      "bike_hours": 1.0,
+      "total_hours": 1.1,
+      "bike_hours": 0.0,
       "swim_meters": 0,
-      "srpe_load": 322,
-      "rpe_covered": 3,
+      "srpe_load": 202,
+      "rpe_covered": 2,
       "rpe_missing": 0
     },
     {
@@ -288,16 +283,16 @@
       "week": 16,
       "phase": "3 – Build I",
       "recovery_week": true,
-      "swims": 0,
+      "swims": 1,
       "bikes": 0,
       "gyms": 0,
       "runs": 0,
       "run_km": 0.0,
-      "total_hours": 0.2,
+      "total_hours": 0.6,
       "bike_hours": 0.0,
-      "swim_meters": 0,
-      "srpe_load": 0,
-      "rpe_covered": 0,
+      "swim_meters": 1150,
+      "srpe_load": 130,
+      "rpe_covered": 1,
       "rpe_missing": 1
     }
   ],
@@ -305,10 +300,10 @@
     {
       "sport": "swim",
       "label": "Schwimmen",
-      "sessions_total": 13,
+      "sessions_total": 14,
       "sessions_week": 0,
-      "hours_total": 6.4,
-      "km_total": 15.8,
+      "hours_total": 6.8,
+      "km_total": 17.0,
       "target_per_week": 2,
       "longest_km": 1.9,
       "longest_min": 61.1
@@ -316,11 +311,11 @@
     {
       "sport": "bike",
       "label": "Rad",
-      "sessions_total": 19,
+      "sessions_total": 18,
       "sessions_week": 0,
-      "hours_total": 20.9,
-      "km_total": 528.3,
-      "target_per_week": 2,
+      "hours_total": 19.9,
+      "km_total": 495.9,
+      "target_per_week": 3,
       "longest_km": 46.0,
       "longest_min": 120.9
     },
@@ -350,7 +345,7 @@
       "sport": "mobility",
       "label": "Mobility",
       "sessions_total": 1,
-      "sessions_week": 1,
+      "sessions_week": 0,
       "hours_total": 0.2,
       "km_total": 0.0,
       "target_per_week": null,
@@ -389,10 +384,6 @@
     "walkrun_race_km": 21.1,
     "load_trend": [
       {
-        "week": 10,
-        "load": 179
-      },
-      {
         "week": 11,
         "load": 392
       },
@@ -411,6 +402,10 @@
       {
         "week": 15,
         "load": 66
+      },
+      {
+        "week": 16,
+        "load": 130
       }
     ]
   },
@@ -429,6 +424,23 @@
     }
   },
   "activities": [
+    {
+      "date": "2026-11-22",
+      "activity_id": 25161261411,
+      "name": "70.3 W16 Schwimmen CSS",
+      "sport": "swim",
+      "type_raw": "lap_swimming",
+      "duration_min": 26.0,
+      "distance_km": 1.15,
+      "avg_hr": 143.0,
+      "max_hr": 175.0,
+      "avg_power": null,
+      "norm_power": null,
+      "elevation_m": 0,
+      "pace_per_100m": 135,
+      "rpe_garmin": 5.0,
+      "feel_garmin": 5.0
+    },
     {
       "date": "2026-11-18",
       "activity_id": 25125008019,
@@ -1089,30 +1101,9 @@
       "pace_per_100m": null,
       "rpe_garmin": 4.0,
       "feel_garmin": 5.0
-    },
-    {
-      "date": "2026-08-26",
-      "activity_id": 24129861934,
-      "name": "Frederick County Laufen",
-      "sport": "run",
-      "type_raw": "running",
-      "duration_min": 20.9,
-      "distance_km": 3.14,
-      "avg_hr": 134.0,
-      "max_hr": 149.0,
-      "avg_power": 327.0,
-      "norm_power": 335.0,
-      "elevation_m": 17,
-      "pace_per_100m": null,
-      "rpe_garmin": 1,
-      "feel_garmin": 5.0
     }
   ],
   "rhr": [
-    {
-      "date": "2026-09-23",
-      "bpm": 64
-    },
     {
       "date": "2026-09-24",
       "bpm": 47
@@ -1347,7 +1338,11 @@
     },
     {
       "date": "2026-11-22",
-      "bpm": 58
+      "bpm": 41
+    },
+    {
+      "date": "2026-11-23",
+      "bpm": 57
     }
   ],
   "weights": [
@@ -1358,13 +1353,6 @@
     }
   ],
   "sleep": [
-    {
-      "date": "2026-10-24",
-      "score": 87,
-      "total_h": 8.82,
-      "hrv": 65,
-      "rhr": 47
-    },
     {
       "date": "2026-10-25",
       "score": 89,
@@ -1563,9 +1551,16 @@
     },
     {
       "date": "2026-11-22",
-      "total_h": 0.54,
-      "hrv": 50,
-      "rhr": 58
+      "score": 76,
+      "total_h": 8.84,
+      "hrv": 72,
+      "rhr": 41
+    },
+    {
+      "date": "2026-11-23",
+      "total_h": 1.38,
+      "hrv": 45,
+      "rhr": 57
     }
   ],
   "swim_pace": [
@@ -1608,6 +1603,10 @@
     {
       "week": 15,
       "median_pace_s": 108
+    },
+    {
+      "week": 16,
+      "median_pace_s": 135
     }
   ]
 }

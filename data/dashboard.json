@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-24T05:17:54+00:00",
+  "generated_at": "2026-11-25T04:09:03+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 151,
+    "days_to_go": 150,
     "weeks_to_go": 21,
     "swim_km": 1.9,
     "bike_km": 90,
@@ -67,9 +67,9 @@
   "current": {
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
-    "rhr_bpm": 40,
-    "sleep_h_7d": 7.8,
-    "readiness": 76,
+    "rhr_bpm": 44,
+    "sleep_h_7d": 8.0,
+    "readiness": 74,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
@@ -78,7 +78,12 @@
     {
       "level": "red",
       "metric": "sRPE-Last",
-      "text": "Wochenlast +371% (Grenze 15%). Naechste Qualitaetseinheit zuruecknehmen."
+      "text": "Wochenlast +62% (Grenze 15%). Naechste Qualitaetseinheit zuruecknehmen."
+    },
+    {
+      "level": "amber",
+      "metric": "Schwimmfrequenz",
+      "text": "Nur 1 Schwimmeinheiten diese Woche (Ziel 2). Groesster Hebel im Plan."
     }
   ],
   "weekly": [
@@ -89,13 +94,13 @@
       "swims": 0,
       "bikes": 0,
       "gyms": 0,
-      "runs": 2,
-      "run_km": 10.4,
-      "total_hours": 1.1,
+      "runs": 1,
+      "run_km": 7.2,
+      "total_hours": 0.8,
       "bike_hours": 0.0,
       "swim_meters": 0,
-      "srpe_load": 202,
-      "rpe_covered": 2,
+      "srpe_load": 182,
+      "rpe_covered": 1,
       "rpe_missing": 0
     },
     {
@@ -289,16 +294,32 @@
       "srpe_load": 130,
       "rpe_covered": 1,
       "rpe_missing": 1
+    },
+    {
+      "week": 17,
+      "phase": "3 – Build I",
+      "recovery_week": false,
+      "swims": 1,
+      "bikes": 0,
+      "gyms": 0,
+      "runs": 0,
+      "run_km": 0.0,
+      "total_hours": 0.6,
+      "bike_hours": 0.0,
+      "swim_meters": 1880,
+      "srpe_load": 107,
+      "rpe_covered": 1,
+      "rpe_missing": 0
     }
   ],
   "by_sport": [
     {
       "sport": "swim",
       "label": "Schwimmen",
-      "sessions_total": 14,
-      "sessions_week": 0,
-      "hours_total": 6.8,
-      "km_total": 17.0,
+      "sessions_total": 15,
+      "sessions_week": 1,
+      "hours_total": 7.4,
+      "km_total": 18.8,
       "target_per_week": 2,
       "longest_km": 1.9,
       "longest_min": 61.1
@@ -328,10 +349,10 @@
     {
       "sport": "run",
       "label": "Laufen",
-      "sessions_total": 7,
+      "sessions_total": 6,
       "sessions_week": 0,
-      "hours_total": 5.4,
-      "km_total": 50.3,
+      "hours_total": 5.0,
+      "km_total": 47.2,
       "target_per_week": null,
       "longest_km": 16.0,
       "longest_min": 108.8
@@ -375,13 +396,9 @@
     "swim_longest_km": 1.93,
     "swim_race_km": 1.9,
     "walkrun_longest_km": 16.0,
-    "walkrun_total_km": 50.3,
+    "walkrun_total_km": 47.2,
     "walkrun_race_km": 21.1,
     "load_trend": [
-      {
-        "week": 11,
-        "load": 392
-      },
       {
         "week": 12,
         "load": 162
@@ -401,6 +418,10 @@
       {
         "week": 16,
         "load": 130
+      },
+      {
+        "week": 17,
+        "load": 107
       }
     ]
   },
@@ -419,6 +440,23 @@
     }
   },
   "activities": [
+    {
+      "date": "2026-11-24",
+      "activity_id": 25187431956,
+      "name": "70.3 W17 Schwimmen Ausdauer",
+      "sport": "swim",
+      "type_raw": "lap_swimming",
+      "duration_min": 35.8,
+      "distance_km": 1.88,
+      "avg_hr": 137.0,
+      "max_hr": 157.0,
+      "avg_power": null,
+      "norm_power": null,
+      "elevation_m": 0,
+      "pace_per_100m": 115,
+      "rpe_garmin": 3.0,
+      "feel_garmin": 5.0
+    },
     {
       "date": "2026-11-22",
       "activity_id": 25161261411,
@@ -1079,34 +1117,9 @@
       "pace_per_100m": 155,
       "rpe_garmin": 5.0,
       "feel_garmin": 2.5
-    },
-    {
-      "date": "2026-08-29",
-      "activity_id": 24161369428,
-      "name": "Philadelphia - Basis",
-      "sport": "run",
-      "type_raw": "running",
-      "duration_min": 45.5,
-      "distance_km": 7.24,
-      "avg_hr": 144.0,
-      "max_hr": 164.0,
-      "avg_power": 330.0,
-      "norm_power": 341.0,
-      "elevation_m": 36,
-      "pace_per_100m": null,
-      "rpe_garmin": 4.0,
-      "feel_garmin": 5.0
     }
   ],
   "rhr": [
-    {
-      "date": "2026-09-24",
-      "bpm": 47
-    },
-    {
-      "date": "2026-09-25",
-      "bpm": 44
-    },
     {
       "date": "2026-09-26",
       "bpm": 43
@@ -1338,6 +1351,14 @@
     {
       "date": "2026-11-23",
       "bpm": 40
+    },
+    {
+      "date": "2026-11-24",
+      "bpm": 49
+    },
+    {
+      "date": "2026-11-25",
+      "bpm": 44
     }
   ],
   "weights": [
@@ -1348,20 +1369,6 @@
     }
   ],
   "sleep": [
-    {
-      "date": "2026-10-25",
-      "score": 89,
-      "total_h": 9.05,
-      "hrv": 83,
-      "rhr": 42
-    },
-    {
-      "date": "2026-10-26",
-      "score": 51,
-      "total_h": 0.17,
-      "hrv": null,
-      "rhr": null
-    },
     {
       "date": "2026-10-27",
       "score": 86,
@@ -1557,6 +1564,20 @@
       "total_h": 7.6,
       "hrv": 82,
       "rhr": 40
+    },
+    {
+      "date": "2026-11-24",
+      "score": 85,
+      "total_h": 8.73,
+      "hrv": 59,
+      "rhr": 49
+    },
+    {
+      "date": "2026-11-25",
+      "score": 62,
+      "total_h": 5.88,
+      "hrv": 83,
+      "rhr": 44
     }
   ],
   "swim_pace": [
@@ -1603,6 +1624,10 @@
     {
       "week": 16,
       "median_pace_s": 135
+    },
+    {
+      "week": 17,
+      "median_pace_s": 115
     }
   ]
 }

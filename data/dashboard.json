@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-27T03:37:14+00:00",
+  "generated_at": "2026-11-28T03:16:58+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 148,
+    "days_to_go": 147,
     "weeks_to_go": 21,
     "swim_km": 1.9,
     "bike_km": 90,
@@ -67,9 +67,9 @@
   "current": {
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
-    "rhr_bpm": 60,
-    "sleep_h_7d": 8.1,
-    "readiness": 50,
+    "rhr_bpm": 50,
+    "sleep_h_7d": 7.1,
+    "readiness": 54,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
@@ -81,28 +81,22 @@
       "text": "Wochenlast +62% (Grenze 15%). Naechste Qualitaetseinheit zuruecknehmen."
     },
     {
+      "level": "red",
+      "metric": "Ruhepuls",
+      "text": "RHF 3 Tage in Folge 5+ bpm ueber Baseline (44). Naechste Einheit → Zone 2."
+    },
+    {
       "level": "amber",
       "metric": "Schwimmfrequenz",
       "text": "Nur 1 Schwimmeinheiten diese Woche (Ziel 2). Groesster Hebel im Plan."
+    },
+    {
+      "level": "amber",
+      "metric": "Schlaf",
+      "text": "Schnitt 7.1 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
     }
   ],
   "weekly": [
-    {
-      "week": 4,
-      "phase": "1 – Grundlage",
-      "recovery_week": true,
-      "swims": 0,
-      "bikes": 0,
-      "gyms": 0,
-      "runs": 1,
-      "run_km": 7.2,
-      "total_hours": 0.8,
-      "bike_hours": 0.0,
-      "swim_meters": 0,
-      "srpe_load": 182,
-      "rpe_covered": 1,
-      "rpe_missing": 0
-    },
     {
       "week": 5,
       "phase": "1 – Grundlage",
@@ -349,10 +343,10 @@
     {
       "sport": "run",
       "label": "Laufen",
-      "sessions_total": 6,
+      "sessions_total": 5,
       "sessions_week": 0,
-      "hours_total": 5.0,
-      "km_total": 47.2,
+      "hours_total": 4.3,
+      "km_total": 39.9,
       "target_per_week": null,
       "longest_km": 16.0,
       "longest_min": 108.8
@@ -396,7 +390,7 @@
     "swim_longest_km": 1.93,
     "swim_race_km": 1.9,
     "walkrun_longest_km": 16.0,
-    "walkrun_total_km": 47.2,
+    "walkrun_total_km": 39.9,
     "walkrun_race_km": 21.1,
     "load_trend": [
       {
@@ -1121,10 +1115,6 @@
   ],
   "rhr": [
     {
-      "date": "2026-09-28",
-      "bpm": 46
-    },
-    {
       "date": "2026-09-29",
       "bpm": 45
     },
@@ -1359,6 +1349,10 @@
     {
       "date": "2026-11-27",
       "bpm": 60
+    },
+    {
+      "date": "2026-11-28",
+      "bpm": 50
     }
   ],
   "weights": [
@@ -1369,13 +1363,6 @@
     }
   ],
   "sleep": [
-    {
-      "date": "2026-10-29",
-      "score": 76,
-      "total_h": 8.52,
-      "hrv": 92,
-      "rhr": 40
-    },
     {
       "date": "2026-10-30",
       "score": 76,
@@ -1575,9 +1562,16 @@
     {
       "date": "2026-11-27",
       "score": 31,
-      "total_h": 4.39,
+      "total_h": 5.22,
       "hrv": 67,
       "rhr": 60
+    },
+    {
+      "date": "2026-11-28",
+      "score": 38,
+      "total_h": 4.08,
+      "hrv": 80,
+      "rhr": 50
     }
   ],
   "swim_pace": [

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T02:53:31+00:00",
+  "generated_at": "2026-12-06T02:18:41+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 140,
-    "weeks_to_go": 20,
+    "days_to_go": 139,
+    "weeks_to_go": 19,
     "swim_km": 1.9,
     "bike_km": 90,
     "run_km": 21.1
@@ -67,9 +67,9 @@
   "current": {
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
-    "rhr_bpm": 44,
-    "sleep_h_7d": 7.0,
-    "readiness": 82,
+    "rhr_bpm": 52,
+    "sleep_h_7d": 6.9,
+    "readiness": 69,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
@@ -82,8 +82,13 @@
     },
     {
       "level": "amber",
+      "metric": "RPE",
+      "text": "2 von 3 Einheiten ohne Bewertung. Lastzahl untertreibt."
+    },
+    {
+      "level": "amber",
       "metric": "Schlaf",
-      "text": "Schnitt 7.0 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
+      "text": "Schnitt 6.9 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
     }
   ],
   "weekly": [
@@ -284,16 +289,16 @@
       "phase": "3 – Build I",
       "recovery_week": false,
       "swims": 1,
-      "bikes": 1,
+      "bikes": 2,
       "gyms": 0,
       "runs": 0,
       "run_km": 0.0,
-      "total_hours": 0.7,
-      "bike_hours": 0.4,
+      "total_hours": 1.7,
+      "bike_hours": 1.4,
       "swim_meters": 3450,
       "srpe_load": 35,
       "rpe_covered": 1,
-      "rpe_missing": 1
+      "rpe_missing": 2
     }
   ],
   "by_sport": [
@@ -311,10 +316,10 @@
     {
       "sport": "bike",
       "label": "Rad",
-      "sessions_total": 18,
-      "sessions_week": 1,
-      "hours_total": 18.8,
-      "km_total": 469.5,
+      "sessions_total": 19,
+      "sessions_week": 2,
+      "hours_total": 19.8,
+      "km_total": 497.4,
       "target_per_week": 3,
       "longest_km": 46.0,
       "longest_min": 120.9
@@ -357,7 +362,7 @@
     "ftp_used": 252,
     "bike_zone_min": {
       "recovery": 0,
-      "endurance": 708,
+      "endurance": 768,
       "tempo": 287,
       "sweetspot": 52,
       "threshold": 0,
@@ -365,7 +370,7 @@
     },
     "bike_quality_min": 52,
     "bike_quality_target_min": 80,
-    "bike_sessions_analyzed": 17,
+    "bike_sessions_analyzed": 18,
     "race_power_w": [
       189,
       202
@@ -424,6 +429,23 @@
     }
   },
   "activities": [
+    {
+      "date": "2026-12-05",
+      "activity_id": 25302568355,
+      "name": "Zwift - Neues Workout",
+      "sport": "bike",
+      "type_raw": "virtual_ride",
+      "duration_min": 60.2,
+      "distance_km": 27.89,
+      "avg_hr": 154.0,
+      "max_hr": 167.0,
+      "avg_power": 164.0,
+      "norm_power": 164.9885009483715,
+      "elevation_m": 265,
+      "pace_per_100m": null,
+      "rpe_garmin": null,
+      "feel_garmin": null
+    },
     {
       "date": "2026-12-04",
       "activity_id": 25291226633,
@@ -1084,30 +1106,9 @@
       "pace_per_100m": null,
       "rpe_garmin": 3.0,
       "feel_garmin": 5.0
-    },
-    {
-      "date": "2026-09-07",
-      "activity_id": 24275204348,
-      "name": "München Laufen",
-      "sport": "run",
-      "type_raw": "running",
-      "duration_min": 36.1,
-      "distance_km": 5.62,
-      "avg_hr": 152.0,
-      "max_hr": 167.0,
-      "avg_power": 329.0,
-      "norm_power": 333.0,
-      "elevation_m": 5,
-      "pace_per_100m": null,
-      "rpe_garmin": 3.0,
-      "feel_garmin": 5.0
     }
   ],
   "rhr": [
-    {
-      "date": "2026-10-05",
-      "bpm": 45
-    },
     {
       "date": "2026-10-06",
       "bpm": 43
@@ -1343,6 +1344,10 @@
     {
       "date": "2026-12-04",
       "bpm": 44
+    },
+    {
+      "date": "2026-12-05",
+      "bpm": 52
     }
   ],
   "weights": [
@@ -1353,13 +1358,6 @@
     }
   ],
   "sleep": [
-    {
-      "date": "2026-11-06",
-      "score": 78,
-      "total_h": 9.45,
-      "hrv": 84,
-      "rhr": 40
-    },
     {
       "date": "2026-11-07",
       "score": 70,
@@ -1558,7 +1556,14 @@
     },
     {
       "date": "2026-12-05",
-      "total_h": 0.28,
+      "score": 71,
+      "total_h": 7.38,
+      "hrv": 72,
+      "rhr": 52
+    },
+    {
+      "date": "2026-12-06",
+      "total_h": 0.38,
       "hrv": null,
       "rhr": null
     }

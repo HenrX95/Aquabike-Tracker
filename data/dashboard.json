@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-06T02:18:41+00:00",
+  "generated_at": "2026-12-07T02:30:53+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 139,
+    "days_to_go": 138,
     "weeks_to_go": 19,
     "swim_km": 1.9,
     "bike_km": 90,
     "run_km": 21.1
   },
   "plan": {
-    "current_week": 18,
-    "phase": "3 – Build I",
+    "current_week": 19,
+    "phase": "4 – Build II",
     "recovery_week": false,
     "weeks_total": 38,
     "sport_targets": {
       "swim": 2,
-      "bike": 3,
+      "bike": 4,
       "gym": 2
     },
-    "bike_hours_target": 5.0,
-    "ftp_waypoint_w": 262,
-    "weight_target_kg": 85.5,
+    "bike_hours_target": 6.0,
+    "ftp_waypoint_w": 273,
+    "weight_target_kg": 85.3,
     "deficit_active": true
   },
   "targets": {
@@ -67,9 +67,9 @@
   "current": {
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
-    "rhr_bpm": 52,
-    "sleep_h_7d": 6.9,
-    "readiness": 69,
+    "rhr_bpm": 44,
+    "sleep_h_7d": 6.8,
+    "readiness": 83,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
@@ -88,26 +88,10 @@
     {
       "level": "amber",
       "metric": "Schlaf",
-      "text": "Schnitt 6.9 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
+      "text": "Schnitt 6.8 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
     }
   ],
   "weekly": [
-    {
-      "week": 6,
-      "phase": "1 – Grundlage",
-      "recovery_week": false,
-      "swims": 0,
-      "bikes": 0,
-      "gyms": 0,
-      "runs": 1,
-      "run_km": 5.6,
-      "total_hours": 0.6,
-      "bike_hours": 0.0,
-      "swim_meters": 0,
-      "srpe_load": 108,
-      "rpe_covered": 1,
-      "rpe_missing": 0
-    },
     {
       "week": 7,
       "phase": "1 – Grundlage",
@@ -306,7 +290,7 @@
       "sport": "swim",
       "label": "Schwimmen",
       "sessions_total": 15,
-      "sessions_week": 1,
+      "sessions_week": 0,
       "hours_total": 7.6,
       "km_total": 22.1,
       "target_per_week": 2,
@@ -317,10 +301,10 @@
       "sport": "bike",
       "label": "Rad",
       "sessions_total": 19,
-      "sessions_week": 2,
+      "sessions_week": 0,
       "hours_total": 19.8,
       "km_total": 497.4,
-      "target_per_week": 3,
+      "target_per_week": 4,
       "longest_km": 46.0,
       "longest_min": 120.9
     },
@@ -338,10 +322,10 @@
     {
       "sport": "run",
       "label": "Laufen",
-      "sessions_total": 5,
+      "sessions_total": 4,
       "sessions_week": 0,
-      "hours_total": 4.3,
-      "km_total": 39.9,
+      "hours_total": 3.7,
+      "km_total": 34.3,
       "target_per_week": null,
       "longest_km": 16.0,
       "longest_min": 108.8
@@ -369,7 +353,7 @@
       "vo2": 0
     },
     "bike_quality_min": 52,
-    "bike_quality_target_min": 80,
+    "bike_quality_target_min": 100,
     "bike_sessions_analyzed": 18,
     "race_power_w": [
       189,
@@ -377,7 +361,7 @@
     ],
     "race_power_longest_min": 76,
     "race_power_total_min": 339,
-    "race_power_target_min": 45,
+    "race_power_target_min": 60,
     "race_power_final_target_min": 150,
     "aero_minutes_week": null,
     "decoupling_pct": null,
@@ -385,7 +369,7 @@
     "swim_longest_km": 3.45,
     "swim_race_km": 1.9,
     "walkrun_longest_km": 16.0,
-    "walkrun_total_km": 39.9,
+    "walkrun_total_km": 34.3,
     "walkrun_race_km": 21.1,
     "load_trend": [
       {
@@ -1110,10 +1094,6 @@
   ],
   "rhr": [
     {
-      "date": "2026-10-06",
-      "bpm": 43
-    },
-    {
       "date": "2026-10-07",
       "bpm": 43
     },
@@ -1348,6 +1328,10 @@
     {
       "date": "2026-12-05",
       "bpm": 52
+    },
+    {
+      "date": "2026-12-06",
+      "bpm": 44
     }
   ],
   "weights": [
@@ -1358,13 +1342,6 @@
     }
   ],
   "sleep": [
-    {
-      "date": "2026-11-07",
-      "score": 70,
-      "total_h": 6.41,
-      "hrv": 87,
-      "rhr": 42
-    },
     {
       "date": "2026-11-08",
       "score": 73,
@@ -1563,7 +1540,14 @@
     },
     {
       "date": "2026-12-06",
-      "total_h": 0.38,
+      "score": 76,
+      "total_h": 8.66,
+      "hrv": 85,
+      "rhr": 44
+    },
+    {
+      "date": "2026-12-07",
+      "total_h": 0.03,
       "hrv": null,
       "rhr": null
     }

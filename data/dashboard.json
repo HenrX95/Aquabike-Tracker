@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T07:05:31+00:00",
+  "generated_at": "2026-12-09T05:40:24+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 137,
+    "days_to_go": 136,
     "weeks_to_go": 19,
     "swim_km": 1.9,
     "bike_km": 90,
@@ -67,8 +67,8 @@
   "current": {
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
-    "rhr_bpm": 42,
-    "sleep_h_7d": 7.8,
+    "rhr_bpm": 57,
+    "sleep_h_7d": 6.8,
     "readiness": 67,
     "ftp_w": 252,
     "css_s": 115,
@@ -84,6 +84,11 @@
       "level": "amber",
       "metric": "RPE",
       "text": "2 von 3 Einheiten ohne Bewertung. Lastzahl untertreibt."
+    },
+    {
+      "level": "amber",
+      "metric": "Schlaf",
+      "text": "Schnitt 6.8 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
     }
   ],
   "weekly": [
@@ -397,7 +402,7 @@
     "ftp": {
       "current": 252,
       "target": 280,
-      "due_now": 264,
+      "due_now": 265,
       "gap": 28,
       "on_track": false
     },
@@ -1089,10 +1094,6 @@
   ],
   "rhr": [
     {
-      "date": "2026-10-09",
-      "bpm": 45
-    },
-    {
       "date": "2026-10-10",
       "bpm": 42
     },
@@ -1327,6 +1328,10 @@
     {
       "date": "2026-12-08",
       "bpm": 42
+    },
+    {
+      "date": "2026-12-09",
+      "bpm": 57
     }
   ],
   "weights": [
@@ -1337,13 +1342,6 @@
     }
   ],
   "sleep": [
-    {
-      "date": "2026-11-09",
-      "score": 63,
-      "total_h": 6.38,
-      "hrv": 59,
-      "rhr": 44
-    },
     {
       "date": "2026-11-10",
       "score": 70,
@@ -1546,6 +1544,12 @@
       "total_h": 6.27,
       "hrv": 75,
       "rhr": 42
+    },
+    {
+      "date": "2026-12-09",
+      "total_h": 1.19,
+      "hrv": 64,
+      "rhr": 57
     }
   ],
   "swim_pace": [

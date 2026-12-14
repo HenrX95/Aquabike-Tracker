@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-13T09:05:38+00:00",
+  "generated_at": "2026-12-14T09:29:08+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 132,
+    "days_to_go": 131,
     "weeks_to_go": 18,
     "swim_km": 1.9,
     "bike_km": 90,
     "run_km": 21.1
   },
   "plan": {
-    "current_week": 19,
+    "current_week": 20,
     "phase": "4 – Build II",
-    "recovery_week": false,
+    "recovery_week": true,
     "weeks_total": 38,
     "sport_targets": {
       "swim": 2,
-      "bike": 4,
+      "bike": 3,
       "gym": 2
     },
     "bike_hours_target": 6.0,
     "ftp_waypoint_w": 273,
-    "weight_target_kg": 85.3,
+    "weight_target_kg": 85.1,
     "deficit_active": true
   },
   "targets": {
@@ -69,7 +69,7 @@
     "bodyfat_pct": 20,
     "rhr_bpm": 47,
     "sleep_h_7d": 8.5,
-    "readiness": 62,
+    "readiness": 73,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
@@ -299,7 +299,7 @@
       "sessions_week": 0,
       "hours_total": 19.8,
       "km_total": 497.4,
-      "target_per_week": 4,
+      "target_per_week": 3,
       "longest_km": 46.0,
       "longest_min": 120.9
     },
@@ -1089,10 +1089,6 @@
   ],
   "rhr": [
     {
-      "date": "2026-10-13",
-      "bpm": 46
-    },
-    {
       "date": "2026-10-14",
       "bpm": 42
     },
@@ -1327,6 +1323,10 @@
     {
       "date": "2026-12-13",
       "bpm": 47
+    },
+    {
+      "date": "2026-12-14",
+      "bpm": 47
     }
   ],
   "weights": [
@@ -1337,13 +1337,6 @@
     }
   ],
   "sleep": [
-    {
-      "date": "2026-11-13",
-      "score": 75,
-      "total_h": 9.75,
-      "hrv": 76,
-      "rhr": 42
-    },
     {
       "date": "2026-11-14",
       "score": 33,
@@ -1543,8 +1536,15 @@
     {
       "date": "2026-12-13",
       "score": 68,
-      "total_h": 8.83,
+      "total_h": 8.86,
       "hrv": 67,
+      "rhr": 47
+    },
+    {
+      "date": "2026-12-14",
+      "score": 73,
+      "total_h": 8.83,
+      "hrv": 65,
       "rhr": 47
     }
   ],

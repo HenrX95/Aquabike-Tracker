@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T09:29:45+00:00",
+  "generated_at": "2026-12-17T01:46:31+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 129,
+    "days_to_go": 128,
     "weeks_to_go": 18,
     "swim_km": 1.9,
     "bike_km": 90,
@@ -87,22 +87,6 @@
     }
   ],
   "weekly": [
-    {
-      "week": 7,
-      "phase": "1 – Grundlage",
-      "recovery_week": false,
-      "swims": 1,
-      "bikes": 0,
-      "gyms": 0,
-      "runs": 0,
-      "run_km": 0.0,
-      "total_hours": 0.6,
-      "bike_hours": 0.0,
-      "swim_meters": 1430,
-      "srpe_load": 136,
-      "rpe_covered": 1,
-      "rpe_missing": 0
-    },
     {
       "week": 8,
       "phase": "1 – Grundlage",
@@ -284,10 +268,10 @@
     {
       "sport": "swim",
       "label": "Schwimmen",
-      "sessions_total": 15,
+      "sessions_total": 14,
       "sessions_week": 0,
-      "hours_total": 7.6,
-      "km_total": 22.1,
+      "hours_total": 7.1,
+      "km_total": 20.7,
       "target_per_week": 2,
       "longest_km": 3.5,
       "longest_min": 61.1
@@ -1051,23 +1035,6 @@
       "pace_per_100m": null,
       "rpe_garmin": null,
       "feel_garmin": null
-    },
-    {
-      "date": "2026-09-17",
-      "activity_id": 24403547751,
-      "name": "Schwimmbad",
-      "sport": "swim",
-      "type_raw": "lap_swimming",
-      "duration_min": 34.0,
-      "distance_km": 1.43,
-      "avg_hr": 137.0,
-      "max_hr": 159.0,
-      "avg_power": null,
-      "norm_power": null,
-      "elevation_m": 0,
-      "pace_per_100m": 143,
-      "rpe_garmin": 4.0,
-      "feel_garmin": 2.5
     }
   ],
   "rhr": [
@@ -1532,10 +1499,6 @@
     }
   ],
   "swim_pace": [
-    {
-      "week": 7,
-      "median_pace_s": 143
-    },
     {
       "week": 8,
       "median_pace_s": 173

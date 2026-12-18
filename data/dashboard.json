@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T01:46:31+00:00",
+  "generated_at": "2026-12-18T00:30:00+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 128,
+    "days_to_go": 127,
     "weeks_to_go": 18,
     "swim_km": 1.9,
     "bike_km": 90,
@@ -381,7 +381,7 @@
     "ftp": {
       "current": 252,
       "target": 280,
-      "due_now": 265,
+      "due_now": 266,
       "gap": 28,
       "on_track": false
     },
@@ -1493,7 +1493,7 @@
     {
       "date": "2026-12-16",
       "score": 85,
-      "total_h": 8.58,
+      "total_h": 8.76,
       "hrv": 93,
       "rhr": 42
     }

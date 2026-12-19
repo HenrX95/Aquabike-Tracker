@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T00:30:00+00:00",
+  "generated_at": "2026-12-19T00:27:07+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 127,
+    "days_to_go": 126,
     "weeks_to_go": 18,
     "swim_km": 1.9,
     "bike_km": 90,
@@ -67,23 +67,18 @@
   "current": {
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
-    "rhr_bpm": 42,
-    "sleep_h_7d": 9.2,
-    "readiness": 81,
+    "rhr_bpm": 55,
+    "sleep_h_7d": 8.3,
+    "readiness": 76,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
   },
   "flags": [
     {
-      "level": "amber",
-      "metric": "Schwimmfrequenz",
-      "text": "Nur 1 Schwimmeinheiten diese Woche (Ziel 2). Groesster Hebel im Plan."
-    },
-    {
-      "level": "amber",
-      "metric": "RPE",
-      "text": "2 von 3 Einheiten ohne Bewertung. Lastzahl untertreibt."
+      "level": "green",
+      "metric": "Alles",
+      "text": "Keine Warnungen. Plan laeuft."
     }
   ],
   "weekly": [
@@ -262,16 +257,32 @@
       "srpe_load": 35,
       "rpe_covered": 1,
       "rpe_missing": 2
+    },
+    {
+      "week": 20,
+      "phase": "4 – Build II",
+      "recovery_week": true,
+      "swims": 1,
+      "bikes": 0,
+      "gyms": 0,
+      "runs": 0,
+      "run_km": 0.0,
+      "total_hours": 0.4,
+      "bike_hours": 0.0,
+      "swim_meters": 1000,
+      "srpe_load": 105,
+      "rpe_covered": 1,
+      "rpe_missing": 0
     }
   ],
   "by_sport": [
     {
       "sport": "swim",
       "label": "Schwimmen",
-      "sessions_total": 14,
-      "sessions_week": 0,
-      "hours_total": 7.1,
-      "km_total": 20.7,
+      "sessions_total": 15,
+      "sessions_week": 1,
+      "hours_total": 7.5,
+      "km_total": 21.7,
       "target_per_week": 2,
       "longest_km": 3.5,
       "longest_min": 61.1
@@ -352,10 +363,6 @@
     "walkrun_race_km": 21.1,
     "load_trend": [
       {
-        "week": 13,
-        "load": 304
-      },
-      {
         "week": 14,
         "load": 14
       },
@@ -374,6 +381,10 @@
       {
         "week": 18,
         "load": 35
+      },
+      {
+        "week": 20,
+        "load": 105
       }
     ]
   },
@@ -392,6 +403,23 @@
     }
   },
   "activities": [
+    {
+      "date": "2026-12-18",
+      "activity_id": 25432198589,
+      "name": "70.3 W21 Schwimmen Technik",
+      "sport": "swim",
+      "type_raw": "lap_swimming",
+      "duration_min": 26.4,
+      "distance_km": 1.0,
+      "avg_hr": 134.0,
+      "max_hr": 162.0,
+      "avg_power": null,
+      "norm_power": null,
+      "elevation_m": 0,
+      "pace_per_100m": 159,
+      "rpe_garmin": 4.0,
+      "feel_garmin": 2.5
+    },
     {
       "date": "2026-12-05",
       "activity_id": 25302568355,
@@ -1039,14 +1067,6 @@
   ],
   "rhr": [
     {
-      "date": "2026-10-16",
-      "bpm": 42
-    },
-    {
-      "date": "2026-10-17",
-      "bpm": 42
-    },
-    {
       "date": "2026-10-18",
       "bpm": 44
     },
@@ -1277,6 +1297,14 @@
     {
       "date": "2026-12-16",
       "bpm": 42
+    },
+    {
+      "date": "2026-12-18",
+      "bpm": 38
+    },
+    {
+      "date": "2026-12-19",
+      "bpm": 55
     }
   ],
   "weights": [
@@ -1287,20 +1315,6 @@
     }
   ],
   "sleep": [
-    {
-      "date": "2026-11-16",
-      "score": 87,
-      "total_h": 9.26,
-      "hrv": 80,
-      "rhr": 41
-    },
-    {
-      "date": "2026-11-17",
-      "score": 58,
-      "total_h": 6.17,
-      "hrv": 68,
-      "rhr": 45
-    },
     {
       "date": "2026-11-18",
       "score": 67,
@@ -1496,6 +1510,19 @@
       "total_h": 8.76,
       "hrv": 93,
       "rhr": 42
+    },
+    {
+      "date": "2026-12-18",
+      "score": 84,
+      "total_h": 8.91,
+      "hrv": 91,
+      "rhr": 38
+    },
+    {
+      "date": "2026-12-19",
+      "total_h": 1.58,
+      "hrv": 66,
+      "rhr": 55
     }
   ],
   "swim_pace": [
@@ -1542,6 +1569,10 @@
     {
       "week": 18,
       "median_pace_s": 31
+    },
+    {
+      "week": 20,
+      "median_pace_s": 159
     }
   ]
 }

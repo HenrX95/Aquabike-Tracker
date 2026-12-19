@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:27:07+00:00",
+  "generated_at": "2026-12-19T23:51:31+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
@@ -67,9 +67,9 @@
   "current": {
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
-    "rhr_bpm": 55,
-    "sleep_h_7d": 8.3,
-    "readiness": 76,
+    "rhr_bpm": 40,
+    "sleep_h_7d": 9.3,
+    "readiness": 86,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
@@ -1304,7 +1304,7 @@
     },
     {
       "date": "2026-12-19",
-      "bpm": 55
+      "bpm": 40
     }
   ],
   "weights": [
@@ -1520,9 +1520,10 @@
     },
     {
       "date": "2026-12-19",
-      "total_h": 1.58,
-      "hrv": 66,
-      "rhr": 55
+      "score": 78,
+      "total_h": 8.62,
+      "hrv": 86,
+      "rhr": 40
     }
   ],
   "swim_pace": [

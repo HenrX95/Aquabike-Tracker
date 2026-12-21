@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-19T23:51:31+00:00",
+  "generated_at": "2026-12-21T00:22:52+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 126,
-    "weeks_to_go": 18,
+    "days_to_go": 124,
+    "weeks_to_go": 17,
     "swim_km": 1.9,
     "bike_km": 90,
     "run_km": 21.1
   },
   "plan": {
-    "current_week": 20,
+    "current_week": 21,
     "phase": "4 – Build II",
-    "recovery_week": true,
+    "recovery_week": false,
     "weeks_total": 38,
     "sport_targets": {
       "swim": 2,
-      "bike": 3,
+      "bike": 4,
       "gym": 2
     },
     "bike_hours_target": 6.0,
     "ftp_waypoint_w": 273,
-    "weight_target_kg": 85.1,
+    "weight_target_kg": 84.9,
     "deficit_active": true
   },
   "targets": {
@@ -68,8 +68,8 @@
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
     "rhr_bpm": 40,
-    "sleep_h_7d": 9.3,
-    "readiness": 86,
+    "sleep_h_7d": 7.6,
+    "readiness": 74,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
@@ -267,12 +267,12 @@
       "gyms": 0,
       "runs": 0,
       "run_km": 0.0,
-      "total_hours": 0.4,
+      "total_hours": 2.1,
       "bike_hours": 0.0,
       "swim_meters": 1000,
       "srpe_load": 105,
       "rpe_covered": 1,
-      "rpe_missing": 0
+      "rpe_missing": 1
     }
   ],
   "by_sport": [
@@ -280,7 +280,7 @@
       "sport": "swim",
       "label": "Schwimmen",
       "sessions_total": 15,
-      "sessions_week": 1,
+      "sessions_week": 0,
       "hours_total": 7.5,
       "km_total": 21.7,
       "target_per_week": 2,
@@ -294,7 +294,7 @@
       "sessions_week": 0,
       "hours_total": 19.8,
       "km_total": 497.4,
-      "target_per_week": 3,
+      "target_per_week": 4,
       "longest_km": 46.0,
       "longest_min": 120.9
     },
@@ -330,6 +330,17 @@
       "target_per_week": null,
       "longest_km": 0.0,
       "longest_min": 9.4
+    },
+    {
+      "sport": "other",
+      "label": "Sonstiges",
+      "sessions_total": 1,
+      "sessions_week": 0,
+      "hours_total": 1.7,
+      "km_total": 16.5,
+      "target_per_week": null,
+      "longest_km": 16.5,
+      "longest_min": 99.6
     }
   ],
   "analysis": {
@@ -403,6 +414,21 @@
     }
   },
   "activities": [
+    {
+      "date": "2026-12-20",
+      "activity_id": 25454093052,
+      "name": "Alta Badia Skifahren",
+      "sport": "other",
+      "type_raw": "resort_skiing",
+      "duration_min": 99.6,
+      "distance_km": 16.5,
+      "avg_hr": 102.0,
+      "max_hr": 158.0,
+      "avg_power": null,
+      "norm_power": null,
+      "elevation_m": 1423,
+      "pace_per_100m": null
+    },
     {
       "date": "2026-12-18",
       "activity_id": 25432198589,
@@ -1067,10 +1093,6 @@
   ],
   "rhr": [
     {
-      "date": "2026-10-18",
-      "bpm": 44
-    },
-    {
       "date": "2026-10-19",
       "bpm": 46
     },
@@ -1305,6 +1327,10 @@
     {
       "date": "2026-12-19",
       "bpm": 40
+    },
+    {
+      "date": "2026-12-20",
+      "bpm": 40
     }
   ],
   "weights": [
@@ -1315,20 +1341,6 @@
     }
   ],
   "sleep": [
-    {
-      "date": "2026-11-18",
-      "score": 67,
-      "total_h": 6.78,
-      "hrv": 57,
-      "rhr": 48
-    },
-    {
-      "date": "2026-11-19",
-      "score": 57,
-      "total_h": 6.61,
-      "hrv": 70,
-      "rhr": 44
-    },
     {
       "date": "2026-11-20",
       "score": 65,
@@ -1521,9 +1533,22 @@
     {
       "date": "2026-12-19",
       "score": 78,
-      "total_h": 8.62,
+      "total_h": 8.82,
       "hrv": 86,
       "rhr": 40
+    },
+    {
+      "date": "2026-12-20",
+      "score": 72,
+      "total_h": 6.81,
+      "hrv": 89,
+      "rhr": 40
+    },
+    {
+      "date": "2026-12-21",
+      "total_h": 0.05,
+      "hrv": null,
+      "rhr": null
     }
   ],
   "swim_pace": [

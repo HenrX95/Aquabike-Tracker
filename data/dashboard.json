@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T01:24:29+00:00",
+  "generated_at": "2026-12-25T01:17:31+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 121,
+    "days_to_go": 120,
     "weeks_to_go": 17,
     "swim_km": 1.9,
     "bike_km": 90,
@@ -68,7 +68,7 @@
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
     "rhr_bpm": 45,
-    "sleep_h_7d": 7.9,
+    "sleep_h_7d": 5.5,
     "readiness": 92,
     "ftp_w": 252,
     "css_s": 115,
@@ -84,6 +84,11 @@
       "level": "amber",
       "metric": "RPE",
       "text": "1 Einheiten ohne Bewertung. sRPE-Last ist unvollstaendig — auf der Uhr bewerten oder in manual.json nachtragen."
+    },
+    {
+      "level": "amber",
+      "metric": "Schlaf",
+      "text": "Schnitt 5.5 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
     }
   ],
   "weekly": [
@@ -92,15 +97,15 @@
       "phase": "1 – Grundlage",
       "recovery_week": true,
       "swims": 1,
-      "bikes": 1,
+      "bikes": 0,
       "gyms": 0,
       "runs": 1,
       "run_km": 16.0,
-      "total_hours": 3.5,
-      "bike_hours": 1.3,
+      "total_hours": 2.2,
+      "bike_hours": 0.0,
       "swim_meters": 850,
-      "srpe_load": 984,
-      "rpe_covered": 3,
+      "srpe_load": 666,
+      "rpe_covered": 2,
       "rpe_missing": 0
     },
     {
@@ -311,10 +316,10 @@
     {
       "sport": "bike",
       "label": "Rad",
-      "sessions_total": 18,
+      "sessions_total": 17,
       "sessions_week": 0,
-      "hours_total": 19.5,
-      "km_total": 490.5,
+      "hours_total": 18.2,
+      "km_total": 451.2,
       "target_per_week": 4,
       "longest_km": 46.0,
       "longest_min": 120.9
@@ -1091,23 +1096,6 @@
       "pace_per_100m": null,
       "rpe_garmin": 5.0,
       "feel_garmin": 5.0
-    },
-    {
-      "date": "2026-09-25",
-      "activity_id": 24495542819,
-      "name": "München Radfahren",
-      "sport": "bike",
-      "type_raw": "cycling",
-      "duration_min": 79.7,
-      "distance_km": 39.22,
-      "avg_hr": 153.0,
-      "max_hr": 182.0,
-      "avg_power": null,
-      "norm_power": null,
-      "elevation_m": 248,
-      "pace_per_100m": null,
-      "rpe_garmin": 4.0,
-      "feel_garmin": 5.0
     }
   ],
   "rhr": [
@@ -1361,20 +1349,6 @@
   ],
   "sleep": [
     {
-      "date": "2026-11-22",
-      "score": 76,
-      "total_h": 8.84,
-      "hrv": 72,
-      "rhr": 41
-    },
-    {
-      "date": "2026-11-23",
-      "score": 71,
-      "total_h": 7.6,
-      "hrv": 82,
-      "rhr": 40
-    },
-    {
       "date": "2026-11-24",
       "score": 85,
       "total_h": 8.73,
@@ -1569,6 +1543,18 @@
       "total_h": 9.17,
       "hrv": 75,
       "rhr": 45
+    },
+    {
+      "date": "2026-12-24",
+      "total_h": 0.15,
+      "hrv": null,
+      "rhr": null
+    },
+    {
+      "date": "2026-12-25",
+      "total_h": 0.64,
+      "hrv": null,
+      "rhr": null
     }
   ],
   "swim_pace": [

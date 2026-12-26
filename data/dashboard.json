@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T01:17:31+00:00",
+  "generated_at": "2026-12-26T01:07:26+00:00",
   "athlete": "Henrik Hundesrügge",
   "race": {
     "name": "IRONMAN 70.3 Venice-Jesolo",
     "date": "2027-04-24",
-    "days_to_go": 120,
+    "days_to_go": 119,
     "weeks_to_go": 17,
     "swim_km": 1.9,
     "bike_km": 90,
@@ -67,9 +67,9 @@
   "current": {
     "weight_kg": 87.5,
     "bodyfat_pct": 20,
-    "rhr_bpm": 45,
-    "sleep_h_7d": 5.5,
-    "readiness": 92,
+    "rhr_bpm": 44,
+    "sleep_h_7d": 6.7,
+    "readiness": 79,
     "ftp_w": 252,
     "css_s": 115,
     "waist_cm": null
@@ -88,26 +88,10 @@
     {
       "level": "amber",
       "metric": "Schlaf",
-      "text": "Schnitt 5.5 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
+      "text": "Schnitt 6.7 h (Ziel 7.5 h). Im Defizit zaehlt das doppelt."
     }
   ],
   "weekly": [
-    {
-      "week": 8,
-      "phase": "1 – Grundlage",
-      "recovery_week": true,
-      "swims": 1,
-      "bikes": 0,
-      "gyms": 0,
-      "runs": 1,
-      "run_km": 16.0,
-      "total_hours": 2.2,
-      "bike_hours": 0.0,
-      "swim_meters": 850,
-      "srpe_load": 666,
-      "rpe_covered": 2,
-      "rpe_missing": 0
-    },
     {
       "week": 9,
       "phase": "2 – Wiedereinstieg",
@@ -305,10 +289,10 @@
     {
       "sport": "swim",
       "label": "Schwimmen",
-      "sessions_total": 15,
+      "sessions_total": 14,
       "sessions_week": 0,
-      "hours_total": 7.5,
-      "km_total": 21.7,
+      "hours_total": 7.1,
+      "km_total": 20.8,
       "target_per_week": 2,
       "longest_km": 3.5,
       "longest_min": 61.1
@@ -338,13 +322,13 @@
     {
       "sport": "run",
       "label": "Laufen",
-      "sessions_total": 3,
+      "sessions_total": 2,
       "sessions_week": 0,
-      "hours_total": 3.0,
-      "km_total": 28.2,
+      "hours_total": 1.2,
+      "km_total": 12.2,
       "target_per_week": null,
-      "longest_km": 16.0,
-      "longest_min": 108.8
+      "longest_km": 6.5,
+      "longest_min": 40.5
     },
     {
       "sport": "mobility",
@@ -395,8 +379,8 @@
     "decoupling_target_pct": 5.0,
     "swim_longest_km": 3.45,
     "swim_race_km": 1.9,
-    "walkrun_longest_km": 16.0,
-    "walkrun_total_km": 28.2,
+    "walkrun_longest_km": 6.5,
+    "walkrun_total_km": 12.2,
     "walkrun_race_km": 21.1,
     "load_trend": [
       {
@@ -1062,47 +1046,9 @@
       "pace_per_100m": null,
       "rpe_garmin": null,
       "feel_garmin": null
-    },
-    {
-      "date": "2026-09-26",
-      "activity_id": 24505527497,
-      "name": "70.3 W03 Schwimmen Technik",
-      "sport": "swim",
-      "type_raw": "lap_swimming",
-      "duration_min": 24.4,
-      "distance_km": 0.85,
-      "avg_hr": 141.0,
-      "max_hr": 165.0,
-      "avg_power": null,
-      "norm_power": null,
-      "elevation_m": 0,
-      "pace_per_100m": 173,
-      "rpe_garmin": 5.0,
-      "feel_garmin": 2.5
-    },
-    {
-      "date": "2026-09-26",
-      "activity_id": 24503660312,
-      "name": "München Laufen",
-      "sport": "run",
-      "type_raw": "running",
-      "duration_min": 108.8,
-      "distance_km": 16.02,
-      "avg_hr": 161.0,
-      "max_hr": 175.0,
-      "avg_power": 309.0,
-      "norm_power": 317.0,
-      "elevation_m": 49,
-      "pace_per_100m": null,
-      "rpe_garmin": 5.0,
-      "feel_garmin": 5.0
     }
   ],
   "rhr": [
-    {
-      "date": "2026-10-22",
-      "bpm": 42
-    },
     {
       "date": "2026-10-23",
       "bpm": 44
@@ -1338,6 +1284,10 @@
     {
       "date": "2026-12-23",
       "bpm": 45
+    },
+    {
+      "date": "2026-12-25",
+      "bpm": 44
     }
   ],
   "weights": [
@@ -1552,16 +1502,13 @@
     },
     {
       "date": "2026-12-25",
-      "total_h": 0.64,
-      "hrv": null,
-      "rhr": null
+      "score": 68,
+      "total_h": 8.99,
+      "hrv": 84,
+      "rhr": 44
     }
   ],
   "swim_pace": [
-    {
-      "week": 8,
-      "median_pace_s": 173
-    },
     {
       "week": 9,
       "median_pace_s": 182
